@@ -1,0 +1,220 @@
+export const translations = {
+  en: {
+    nav: {
+      home: 'Home',
+      school: 'School',
+      rental: 'Rental',
+      gallery: 'Gallery',
+      faq: 'FAQ',
+      contact: 'Contact',
+      bookNow: 'Book Now'
+    },
+    home: {
+      heroTitle: 'Conquer the Mountain',
+      heroSubtitle: 'Premium Ski & Snowboard Lessons and Equipment Rental',
+      bookLesson: 'Book a Lesson',
+      rentEquipment: 'Rent Equipment',
+      yearsExp: 'Years of Experience',
+      happyStudents: 'Happy Students',
+      professionalInstructors: 'Professional Instructors'
+    },
+    school: {
+      title: 'Ski & Snowboard School',
+      subtitle: 'Learn from the best instructors in the mountains',
+      beginner: 'Beginner',
+      intermediate: 'Intermediate',
+      advanced: 'Advanced',
+      beginnerDesc: 'First time on the snow? Our patient instructors will guide you through the basics.',
+      intermediateDesc: 'Improve your technique and confidence on varied terrain.',
+      advancedDesc: 'Master freeride, park tricks, and advanced techniques.',
+      private: 'Private Lessons',
+      group: 'Group Lessons',
+      ski: 'Skiing',
+      snowboard: 'Snowboarding'
+    },
+    rental: {
+      title: 'Equipment Rental',
+      subtitle: 'Top-quality gear for every rider',
+      whyRent: 'Why Rent With Us?',
+      waxed: 'Always Waxed',
+      topBrands: 'Top Brands',
+      quickFitting: 'Quick Fitting',
+      skis: 'Skis',
+      snowboards: 'Snowboards',
+      boots: 'Boots',
+      helmets: 'Helmets',
+      fullPackage: 'Full Package',
+      adults: 'Adults',
+      kids: 'Kids',
+      perDay: 'per day'
+    },
+    gallery: {
+      title: 'Gallery',
+      subtitle: 'Moments from our mountain adventures'
+    },
+    faq: {
+      title: 'Frequently Asked Questions',
+      subtitle: 'Everything you need to know',
+      q1: 'Do I need to book in advance?',
+      a1: 'We recommend booking in advance, especially during peak season, to ensure availability.',
+      q2: 'Is the lift pass included?',
+      a2: 'Lift passes are not included in lesson or rental prices. You can purchase them separately at the resort.',
+      q3: 'What should I wear?',
+      a3: 'Dress in warm layers, waterproof jacket and pants, gloves, and goggles. We provide helmets with our rental packages.',
+      q4: 'Can I cancel my booking?',
+      a4: 'Free cancellation is available up to 48 hours before your scheduled lesson or rental.',
+      q5: 'Do you offer group discounts?',
+      a5: 'Yes! We offer special rates for groups of 4 or more. Contact us for details.'
+    },
+    contact: {
+      title: 'Contact Us',
+      subtitle: 'Get in touch with our team',
+      name: 'Name',
+      email: 'Email',
+      message: 'Message',
+      send: 'Send Message',
+      phone: 'Phone',
+      address: 'Address',
+      locationText: 'Bansko Ski Resort, Bulgaria'
+    },
+    booking: {
+      title: 'Book Your Adventure',
+      subtitle: 'Fill out the form and we\'ll get back to you shortly',
+      name: 'Full Name',
+      email: 'Email',
+      phone: 'Phone Number',
+      date: 'Preferred Date',
+      bookingType: 'What would you like to book?',
+      lesson: 'Lesson',
+      rental: 'Equipment Rental',
+      lessonType: 'Lesson Type',
+      beginner: 'Beginner',
+      intermediate: 'Intermediate',
+      advanced: 'Advanced',
+      equipmentType: 'Equipment Type',
+      skis: 'Skis',
+      snowboard: 'Snowboard',
+      fullPackage: 'Full Package',
+      groupSize: 'Group Size',
+      private: 'Private (1 person)',
+      small: 'Small Group (2-4 people)',
+      large: 'Large Group (5+ people)',
+      submit: 'Submit Booking',
+      success: 'Booking submitted successfully! We\'ll contact you soon.',
+      error: 'Failed to submit booking. Please try again.'
+    },
+    footer: {
+      tagline: 'Your adventure begins here',
+      followUs: 'Follow Us'
+    }
+  },
+  bg: {
+    nav: {
+      home: 'Начало',
+      school: 'Училище',
+      rental: 'Наем',
+      gallery: 'Галерия',
+      faq: 'Въпроси',
+      contact: 'Контакти',
+      bookNow: 'Резервирай'
+    },
+    home: {
+      heroTitle: 'Покори Планината',
+      heroSubtitle: 'Премиум уроци по ски и сноуборд и наем на оборудване',
+      bookLesson: 'Запази урок',
+      rentEquipment: 'Наеми оборудване',
+      yearsExp: 'Години опит',
+      happyStudents: 'Доволни ученици',
+      professionalInstructors: 'Професионални инструктори'
+    },
+    school: {
+      title: 'Ски и сноуборд училище',
+      subtitle: 'Учете от най-добрите инструктори в планината',
+      beginner: 'Начинаещи',
+      intermediate: 'Напреднали',
+      advanced: 'Експерти',
+      beginnerDesc: 'Първи път на снега? Нашите търпеливи инструктори ще ви научат на основите.',
+      intermediateDesc: 'Подобрете техниката и увереността си на различен терен.',
+      advancedDesc: 'Овладейте фрирайд, парк трикове и напреднали техники.',
+      private: 'Частни уроци',
+      group: 'Групови уроци',
+      ski: 'Ски',
+      snowboard: 'Сноуборд'
+    },
+    rental: {
+      title: 'Наем на оборудване',
+      subtitle: 'Висококачествено оборудване за всеки',
+      whyRent: 'Защо при нас?',
+      waxed: 'Винаги навощени',
+      topBrands: 'Топ марки',
+      quickFitting: 'Бързо обслужване',
+      skis: 'Ски',
+      snowboards: 'Сноубордове',
+      boots: 'Обувки',
+      helmets: 'Каски',
+      fullPackage: 'Пълен пакет',
+      adults: 'Възрастни',
+      kids: 'Деца',
+      perDay: 'на ден'
+    },
+    gallery: {
+      title: 'Галерия',
+      subtitle: 'Моменти от нашите планински приключения'
+    },
+    faq: {
+      title: 'Често задавани въпроси',
+      subtitle: 'Всичко, което трябва да знаете',
+      q1: 'Нужна ли е предварителна резервация?',
+      a1: 'Препоръчваме да резервирате предварително, особено през пиковия сезон.',
+      q2: 'Включен ли е лифт пас?',
+      a2: 'Лифт пасовете не са включени в цената. Можете да ги закупите отделно на курорта.',
+      q3: 'Какво да облека?',
+      a3: 'Облечете се на слоеве, водоустойчиво яке и панталон, ръкавици и очила. Ние предоставяме каски.',
+      q4: 'Мога ли да отменя резервация?',
+      a4: 'Безплатна отмяна е възможна до 48 часа преди урока или наема.',
+      q5: 'Имате ли групови отстъпки?',
+      a5: 'Да! Предлагаме специални цени за групи от 4 или повече души. Свържете се с нас.'
+    },
+    contact: {
+      title: 'Свържете се с нас',
+      subtitle: 'Свържете се с нашия екип',
+      name: 'Име',
+      email: 'Имейл',
+      message: 'Съобщение',
+      send: 'Изпрати',
+      phone: 'Телефон',
+      address: 'Адрес',
+      locationText: 'Ски курорт Банско, България'
+    },
+    booking: {
+      title: 'Резервирай своето приключение',
+      subtitle: 'Попълнете формата и ще се свържем с вас скоро',
+      name: 'Име и фамилия',
+      email: 'Имейл',
+      phone: 'Телефон',
+      date: 'Предпочитана дата',
+      bookingType: 'Какво искате да резервирате?',
+      lesson: 'Урок',
+      rental: 'Наем на оборудване',
+      lessonType: 'Тип урок',
+      beginner: 'Начинаещ',
+      intermediate: 'Напреднал',
+      advanced: 'Експерт',
+      equipmentType: 'Тип оборудване',
+      skis: 'Ски',
+      snowboard: 'Сноуборд',
+      fullPackage: 'Пълен пакет',
+      groupSize: 'Размер на групата',
+      private: 'Частен (1 човек)',
+      small: 'Малка група (2-4 души)',
+      large: 'Голяма група (5+ души)',
+      submit: 'Изпрати резервация',
+      success: 'Резервацията е изпратена успешно! Ще се свържем с вас скоро.',
+      error: 'Грешка при изпращане. Моля, опитайте отново.'
+    },
+    footer: {
+      tagline: 'Вашето приключение започва тук',
+      followUs: 'Последвайте ни'
+    }
+  }
+};
