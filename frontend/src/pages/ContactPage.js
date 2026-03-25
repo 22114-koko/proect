@@ -46,13 +46,14 @@ export default function ContactPage() {
   return (
     <div className="bg-white" data-testid="contact-page">
       {/* Header */}
-      <section className="py-20 md:py-32 bg-slate-50" data-testid="contact-header">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-20 md:py-32 bg-gradient-to-r from-accent to-primary relative overflow-hidden" data-testid="contact-header">
+        <div className="absolute inset-0 bg-secondary/20"></div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-secondary mb-4"
+            className="font-heading text-5xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 drop-shadow-lg"
             data-testid="contact-title"
           >
             {t('contact.title')}
@@ -61,7 +62,7 @@ export default function ContactPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="font-body text-base md:text-lg text-muted-foreground"
+            className="font-body text-xl md:text-2xl font-bold text-white/95"
             data-testid="contact-subtitle"
           >
             {t('contact.subtitle')}
@@ -80,7 +81,7 @@ export default function ContactPage() {
               transition={{ duration: 0.5 }}
               data-testid="contact-info"
             >
-              <h2 className="font-heading text-2xl md:text-3xl font-bold uppercase tracking-tight text-secondary mb-8">
+              <h2 className="font-heading text-3xl md:text-4xl font-black uppercase tracking-tight text-secondary mb-8">
                 {t('contact.address')}
               </h2>
               <div className="space-y-6">
@@ -90,7 +91,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-slate-500 mb-1">{t('contact.phone')}</h3>
-                    <p className="font-body text-base text-secondary">+359 888 123 456</p>
+                    <p className="font-body text-lg font-bold text-secondary">+359 888 123 456</p>
                   </div>
                 </div>
 
@@ -100,7 +101,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-slate-500 mb-1">{t('contact.email')}</h3>
-                    <p className="font-body text-base text-secondary">info@heroski.bg</p>
+                    <p className="font-body text-lg font-bold text-secondary">info@heroski.bg</p>
                   </div>
                 </div>
 
@@ -110,7 +111,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-slate-500 mb-1">{t('contact.address')}</h3>
-                    <p className="font-body text-base text-secondary">{t('contact.locationText')}</p>
+                    <p className="font-body text-lg font-bold text-secondary">{t('contact.locationText')}</p>
                   </div>
                 </div>
               </div>

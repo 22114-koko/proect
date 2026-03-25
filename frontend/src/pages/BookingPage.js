@@ -64,13 +64,14 @@ export default function BookingPage() {
   return (
     <div className="bg-white" data-testid="booking-page">
       {/* Header */}
-      <section className="py-20 md:py-32 bg-slate-50" data-testid="booking-header">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-20 md:py-32 bg-gradient-to-br from-primary via-blue-600 to-secondary relative overflow-hidden" data-testid="booking-header">
+        <div className="absolute inset-0 bg-accent/10"></div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-secondary mb-4"
+            className="font-heading text-5xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 drop-shadow-lg"
             data-testid="booking-title"
           >
             {t('booking.title')}
@@ -79,7 +80,7 @@ export default function BookingPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="font-body text-base md:text-lg text-muted-foreground"
+            className="font-body text-xl md:text-2xl font-bold text-white/95"
             data-testid="booking-subtitle"
           >
             {t('booking.subtitle')}

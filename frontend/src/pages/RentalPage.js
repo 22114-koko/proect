@@ -25,13 +25,14 @@ export default function RentalPage() {
   return (
     <div className="bg-white" data-testid="rental-page">
       {/* Header */}
-      <section className="py-20 md:py-32 bg-slate-50" data-testid="rental-header">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-20 md:py-32 bg-gradient-to-br from-accent via-primary to-blue-600 relative overflow-hidden" data-testid="rental-header">
+        <div className="absolute inset-0 bg-secondary/20"></div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-secondary mb-4"
+            className="font-heading text-5xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 drop-shadow-lg"
             data-testid="rental-title"
           >
             {t('rental.title')}
@@ -40,7 +41,7 @@ export default function RentalPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="font-body text-base md:text-lg text-muted-foreground"
+            className="font-body text-xl md:text-2xl font-bold text-white/95"
             data-testid="rental-subtitle"
           >
             {t('rental.subtitle')}
@@ -95,9 +96,9 @@ export default function RentalPage() {
           >
             {/* Table Header */}
             <div className="grid grid-cols-3 bg-secondary text-white p-6">
-              <div className="font-heading text-xl font-bold uppercase tracking-tight" data-testid="pricing-header-equipment">Equipment</div>
-              <div className="font-heading text-xl font-bold uppercase tracking-tight text-center" data-testid="pricing-header-adults">{t('rental.adults')}</div>
-              <div className="font-heading text-xl font-bold uppercase tracking-tight text-center" data-testid="pricing-header-kids">{t('rental.kids')}</div>
+              <div className="font-heading text-xl md:text-2xl font-black uppercase tracking-tight" data-testid="pricing-header-equipment">Equipment</div>
+              <div className="font-heading text-xl md:text-2xl font-black uppercase tracking-tight text-center" data-testid="pricing-header-adults">{t('rental.adults')}</div>
+              <div className="font-heading text-xl md:text-2xl font-black uppercase tracking-tight text-center" data-testid="pricing-header-kids">{t('rental.kids')}</div>
             </div>
 
             {/* Table Rows */}
@@ -107,14 +108,14 @@ export default function RentalPage() {
                 className={`grid grid-cols-3 p-6 border-b border-slate-200 last:border-0 ${idx % 2 === 0 ? 'bg-slate-50' : 'bg-white'}`}
                 data-testid={`pricing-row-${idx}`}
               >
-                <div className="font-body text-base font-semibold text-secondary">{item.name}</div>
+                <div className="font-body text-lg font-bold text-secondary">{item.name}</div>
                 <div className="font-body text-base text-secondary text-center">
-                  <span className="font-accent text-2xl font-bold text-primary">€{item.priceAdult}</span>
-                  <span className="text-sm text-muted-foreground ml-1">{t('rental.perDay')}</span>
+                  <span className="font-accent text-3xl font-bold text-primary">€{item.priceAdult}</span>
+                  <span className="text-sm font-bold text-slate-600 ml-1">{t('rental.perDay')}</span>
                 </div>
                 <div className="font-body text-base text-secondary text-center">
-                  <span className="font-accent text-2xl font-bold text-primary">€{item.priceKid}</span>
-                  <span className="text-sm text-muted-foreground ml-1">{t('rental.perDay')}</span>
+                  <span className="font-accent text-3xl font-bold text-primary">€{item.priceKid}</span>
+                  <span className="text-sm font-bold text-slate-600 ml-1">{t('rental.perDay')}</span>
                 </div>
               </div>
             ))}

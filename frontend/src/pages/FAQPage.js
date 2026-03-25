@@ -22,13 +22,14 @@ export default function FAQPage() {
   return (
     <div className="bg-white" data-testid="faq-page">
       {/* Header */}
-      <section className="py-20 md:py-32 bg-slate-50" data-testid="faq-header">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-20 md:py-32 bg-gradient-to-br from-secondary via-slate-800 to-primary relative overflow-hidden" data-testid="faq-header">
+        <div className="absolute inset-0 bg-primary/10"></div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-secondary mb-4"
+            className="font-heading text-5xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 drop-shadow-lg"
             data-testid="faq-title"
           >
             {t('faq.title')}
@@ -37,7 +38,7 @@ export default function FAQPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="font-body text-base md:text-lg text-muted-foreground"
+            className="font-body text-xl md:text-2xl font-bold text-white/95"
             data-testid="faq-subtitle"
           >
             {t('faq.subtitle')}
@@ -61,10 +62,10 @@ export default function FAQPage() {
                   className="bg-white border-2 border-slate-100 px-6 hover:border-primary transition-colors"
                   data-testid={`faq-item-${idx}`}
                 >
-                  <AccordionTrigger className="font-heading text-lg font-bold uppercase tracking-tight text-secondary hover:text-primary py-6 hover:no-underline">
+                  <AccordionTrigger className="font-heading text-xl font-black uppercase tracking-tight text-secondary hover:text-primary py-6 hover:no-underline">
                     {faq.q}
                   </AccordionTrigger>
-                  <AccordionContent className="font-body text-base text-muted-foreground leading-relaxed pb-6">
+                  <AccordionContent className="font-body text-base font-medium text-slate-700 leading-relaxed pb-6">
                     {faq.a}
                   </AccordionContent>
                 </AccordionItem>

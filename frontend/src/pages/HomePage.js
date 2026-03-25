@@ -72,20 +72,21 @@ export default function HomePage() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-20 md:py-32 bg-slate-50" data-testid="stats-section">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-20 md:py-32 bg-gradient-to-br from-primary via-blue-500 to-accent relative overflow-hidden" data-testid="stats-section">
+        <div className="absolute inset-0 bg-secondary/10"></div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               viewport={{ once: true }}
-              className="text-center"
+              className="text-center bg-white/95 backdrop-blur-sm p-8 border-2 border-white shadow-xl"
               data-testid="stat-years"
             >
               <Mountain className="w-16 h-16 text-primary mx-auto mb-4" />
-              <h3 className="font-accent text-6xl font-bold text-secondary mb-2">15+</h3>
-              <p className="font-body text-base font-medium text-muted-foreground">{t('home.yearsExp')}</p>
+              <h3 className="font-accent text-7xl font-bold text-secondary mb-2">15+</h3>
+              <p className="font-body text-lg font-bold text-secondary uppercase tracking-wide">{t('home.yearsExp')}</p>
             </motion.div>
 
             <motion.div
@@ -93,12 +94,12 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
               viewport={{ once: true }}
-              className="text-center"
+              className="text-center bg-white/95 backdrop-blur-sm p-8 border-2 border-white shadow-xl"
               data-testid="stat-students"
             >
               <Users className="w-16 h-16 text-primary mx-auto mb-4" />
-              <h3 className="font-accent text-6xl font-bold text-secondary mb-2">5000+</h3>
-              <p className="font-body text-base font-medium text-muted-foreground">{t('home.happyStudents')}</p>
+              <h3 className="font-accent text-7xl font-bold text-secondary mb-2">5000+</h3>
+              <p className="font-body text-lg font-bold text-secondary uppercase tracking-wide">{t('home.happyStudents')}</p>
             </motion.div>
 
             <motion.div
@@ -106,12 +107,12 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
               viewport={{ once: true }}
-              className="text-center"
+              className="text-center bg-white/95 backdrop-blur-sm p-8 border-2 border-white shadow-xl"
               data-testid="stat-instructors"
             >
               <Award className="w-16 h-16 text-primary mx-auto mb-4" />
-              <h3 className="font-accent text-6xl font-bold text-secondary mb-2">25+</h3>
-              <p className="font-body text-base font-medium text-muted-foreground">{t('home.professionalInstructors')}</p>
+              <h3 className="font-accent text-7xl font-bold text-secondary mb-2">25+</h3>
+              <p className="font-body text-lg font-bold text-secondary uppercase tracking-wide">{t('home.professionalInstructors')}</p>
             </motion.div>
           </div>
         </div>
@@ -127,10 +128,10 @@ export default function HomePage() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-secondary mb-4" data-testid="featured-lessons-title">
+            <h2 className="font-heading text-5xl md:text-7xl font-black uppercase tracking-tight text-secondary mb-6" data-testid="featured-lessons-title">
               {t('school.title')}
             </h2>
-            <p className="font-body text-base md:text-lg text-muted-foreground" data-testid="featured-lessons-subtitle">
+            <p className="font-body text-lg md:text-xl font-semibold text-primary" data-testid="featured-lessons-subtitle">
               {t('school.subtitle')}
             </p>
           </motion.div>
@@ -159,10 +160,10 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="p-8">
-                  <h3 className="font-heading text-2xl md:text-3xl font-bold uppercase tracking-tight text-secondary mb-3">
+                  <h3 className="font-heading text-3xl md:text-4xl font-black uppercase tracking-tight text-secondary mb-4">
                     {t(`school.${lesson.type}`)}
                   </h3>
-                  <p className="font-body text-base text-muted-foreground leading-relaxed">
+                  <p className="font-body text-base font-medium text-slate-700 leading-relaxed">
                     {t(`school.${lesson.type}Desc`)}
                   </p>
                 </div>

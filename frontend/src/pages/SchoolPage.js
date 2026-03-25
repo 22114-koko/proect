@@ -26,13 +26,14 @@ export default function SchoolPage() {
   return (
     <div className="bg-white" data-testid="school-page">
       {/* Header */}
-      <section className="py-20 md:py-32 bg-slate-50" data-testid="school-header">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-20 md:py-32 bg-gradient-to-r from-primary to-accent relative overflow-hidden" data-testid="school-header">
+        <div className="absolute inset-0 bg-secondary/20"></div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-secondary mb-4"
+            className="font-heading text-5xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 drop-shadow-lg"
             data-testid="school-title"
           >
             {t('school.title')}
@@ -41,7 +42,7 @@ export default function SchoolPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="font-body text-base md:text-lg text-muted-foreground"
+            className="font-body text-xl md:text-2xl font-bold text-white/95"
             data-testid="school-subtitle"
           >
             {t('school.subtitle')}
@@ -70,10 +71,10 @@ export default function SchoolPage() {
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                 </div>
-                <h3 className="font-heading text-2xl md:text-3xl font-bold uppercase tracking-tight text-secondary mb-4">
+                <h3 className="font-heading text-3xl md:text-4xl font-black uppercase tracking-tight text-secondary mb-4">
                   {t(`school.${lesson.type}`)}
                 </h3>
-                <p className="font-body text-base text-muted-foreground leading-relaxed mb-6">
+                <p className="font-body text-base font-semibold text-slate-700 leading-relaxed mb-6">
                   {t(`school.${lesson.type}Desc`)}
                 </p>
                 <div className="space-y-2 mb-6">
