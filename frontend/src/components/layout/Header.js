@@ -31,7 +31,7 @@ export const Header = () => {
             <Link
               key={link.path}
               to={link.path}
-              className="font-body text-sm font-semibold uppercase tracking-wide text-secondary hover:text-primary transition-colors"
+              className="font-body text-sm font-bold uppercase tracking-wide text-secondary hover:text-primary transition-colors"
               data-testid={`nav-link-${link.path.slice(1) || 'home'}`}
             >
               {link.label}
@@ -81,7 +81,7 @@ export const Header = () => {
                 key={link.path}
                 to={link.path}
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-3 font-body text-sm font-semibold uppercase tracking-wide text-secondary hover:text-primary transition-colors border-b border-slate-100"
+                className="py-3 font-body text-base font-bold uppercase tracking-wide text-secondary hover:text-primary transition-colors border-b border-slate-100"
                 data-testid={`mobile-nav-link-${link.path.slice(1) || 'home'}`}
               >
                 {link.label}
