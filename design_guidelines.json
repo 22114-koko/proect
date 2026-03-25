@@ -1,0 +1,148 @@
+{
+  "brand_identity": {
+    "name": "Hero Ski & Snowboard School",
+    "core_values": ["Adrenaline", "Professionalism", "Safety", "Progression"],
+    "voice": "Energetic, bold, encouraging, authoritative yet accessible.",
+    "theme": "light_high_contrast"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "\"Barlow Condensed\", sans-serif",
+      "body": "\"DM Sans\", sans-serif",
+      "accent": "\"Teko\", sans-serif"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Teko:wght@300;400;500;600;700&display=swap');"
+    ],
+    "scale": {
+      "h1": "text-6xl md:text-8xl font-bold uppercase tracking-tighter leading-none",
+      "h2": "text-4xl md:text-6xl font-bold uppercase tracking-tight",
+      "h3": "text-2xl md:text-3xl font-bold uppercase tracking-tight",
+      "body": "text-base md:text-lg font-medium leading-relaxed",
+      "small": "text-sm font-semibold tracking-wide uppercase",
+      "button": "text-lg font-bold uppercase tracking-wider"
+    },
+    "rules": "Headings MUST use Barlow Condensed. Body text MUST use DM Sans. Use Teko only for very large numbers or decorative stats."
+  },
+  "colors": {
+    "palette": {
+      "background": "#FFFFFF",
+      "foreground": "#0A0A0A",
+      "primary": "#2E9AFF",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#0A192F",
+      "secondary_foreground": "#FFFFFF",
+      "accent": "#00F0FF",
+      "muted": "#F1F5F9",
+      "muted_foreground": "#64748B",
+      "border": "#E2E8F0",
+      "destructive": "#EF4444"
+    },
+    "usage": {
+      "primary": "Main CTA buttons, active states, key highlights.",
+      "secondary": "Footer background, Navigation background (optional), heavy text elements.",
+      "accent": "Subtle glows, decorative lines, hover effects.",
+      "background": "Main page background - keep it stark white for the 'snow' feel."
+    },
+    "gradients": "Avoid gradients on backgrounds. Use them only on text or subtle button hover states: 'bg-gradient-to-r from-blue-600 to-blue-400'."
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_y": "py-20 md:py-32",
+      "element_gap": "gap-6 md:gap-12"
+    },
+    "grid_system": {
+      "bento_school": "grid grid-cols-1 md:grid-cols-3 gap-6",
+      "rental_list": "grid grid-cols-1 md:grid-cols-12 gap-8",
+      "gallery_masonry": "columns-1 md:columns-3 gap-4 space-y-4"
+    },
+    "rules": "Use generous white space. Don't crowd elements. Every section must have clear top/bottom padding."
+  },
+  "ui_components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-blue-600 rounded-none transform skew-x-[-10deg] px-8 py-4 transition-all duration-300 hover:scale-105 shadow-[4px_4px_0px_0px_rgba(10,25,47,1)]",
+      "secondary": "bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-none transform skew-x-[-10deg] px-8 py-4 transition-all duration-300",
+      "link": "text-primary hover:text-blue-700 underline-offset-4 hover:underline font-bold"
+    },
+    "cards": {
+      "style": "bg-white border-2 border-slate-100 p-8 hover:border-primary transition-colors duration-300 rounded-none relative overflow-hidden group",
+      "hover_effect": "Add a 'group-hover:translate-x-1 group-hover:-translate-y-1' effect to content."
+    },
+    "navigation": {
+      "style": "fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 h-20 flex items-center justify-between px-6",
+      "logo": "font-heading text-4xl font-black italic tracking-tighter text-secondary"
+    },
+    "forms": {
+      "input": "rounded-none border-2 border-slate-200 focus:border-primary bg-slate-50 p-4 font-body focus:ring-0",
+      "label": "font-heading uppercase text-slate-500 text-sm mb-2 block"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1708516607353-5b206d7198f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwzfHxzbm93Ym9hcmRlciUyMGp1bXBpbmclMjBtb3VudGFpbiUyMGJsdWUlMjBza3l8ZW58MHx8fHwxNzc0NDQ5NTU4fDA&ixlib=rb-4.1.0&q=85",
+      "ski_school": {
+        "beginner": "https://images.unsplash.com/photo-1631779202803-7f1415c87a9d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHNraSUyMGxlc3NvbiUyMGdyb3VwJTIwc25vd3xlbnwwfHx8fDE3NzQ0NDk1NjJ8MA&ixlib=rb-4.1.0&q=85",
+        "intermediate": "https://images.unsplash.com/photo-1702299116663-10551462ff79?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHw0fHxza2llciUyMGNhcnZpbmclMjBzbm93JTIwc2xvcGV8ZW58MHx8fHwxNzc0NDQ5NTYxfDA&ixlib=rb-4.1.0&q=85",
+        "advanced": "https://images.unsplash.com/photo-1771271949592-e5506041a88f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHxzbm93Ym9hcmRlciUyMGp1bXBpbmclMjBtb3VudGFpbiUyMGJsdWUlMjBza3l8ZW58MHx8fHwxNzc0NDQ5NTU4fDA&ixlib=rb-4.1.0&q=85"
+      },
+      "rental": {
+        "skis": "https://images.pexels.com/photos/7438213/pexels-photo-7438213.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "shop_interior": "https://images.unsplash.com/photo-1767350759731-5a27b1228828?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHxza2klMjBlcXVpcG1lbnQlMjByZW50YWwlMjBzaG9wJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc0NDQ5NTYxfDA&ixlib=rb-4.1.0&q=85",
+        "goggles": "https://images.pexels.com/photos/903967/pexels-photo-903967.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1768469242608-4a4c48b9941b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHw0fHx3aW50ZXIlMjBtb3VudGFpbiUyMHNjZW5pYyUyMHZpZXclMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzc0NDQ5NTYzfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.pexels.com/photos/36561754/pexels-photo-36561754.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "https://images.unsplash.com/photo-1703885879371-2c9b43cda9ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwzfHxza2llciUyMGNhcnZpbmclMjBzbm93JTIwc2xvcGV8ZW58MHx8fHwxNzc0NDQ5NTYwfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1742238861378-26a1839441a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHw0fHxoYXBweSUyMHNraSUyMGxlc3NvbiUyMGdyb3VwJTIwc25vd3xlbnwwfHx8fDE3NzQ0NDk1NjJ8MA&ixlib=rb-4.1.0&q=85"
+      ]
+    },
+    "icons": "Use 'lucide-react' for all icons. Suggested: Mountain, Wind, MapPin, Phone, Mail, Instagram, Facebook, Calendar, ChevronDown, Check, Snowflake."
+  },
+  "motion": {
+    "viewport_enter": "initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, ease: 'easeOut' }} viewport={{ once: true }}",
+    "hover_scale": "whileHover={{ scale: 1.02 }} transition={{ duration: 0.2 }}",
+    "stagger_children": {
+      "container": "initial='hidden' animate='visible' variants={{ visible: { transition: { staggerChildren: 0.1 } } }}",
+      "item": "variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}"
+    },
+    "parallax": "Use 'framer-motion' with useScroll and useTransform for hero background parallax."
+  },
+  "functionality_rules": {
+    "language_switcher": {
+      "type": "Toggle / Switch",
+      "location": "Header right side",
+      "states": ["EN", "BG"],
+      "default": "EN"
+    },
+    "booking_flow": "Booking button in header links to /booking. Form must capture Name, Email, Date, Lesson Type/Equipment Type.",
+    "contact_form": "Simple fields: Name, Email, Message. Validation required using Zod."
+  },
+  "specific_pages": {
+    "home": {
+      "sections": ["Hero", "Intro/Stats", "Featured Lessons", "Rental Teaser", "Testimonials", "CTA"]
+    },
+    "school": {
+      "layout": "Grid of cards for lesson types. Detailed pricing table below.",
+      "components": ["LessonCard", "PricingTable"]
+    },
+    "rental": {
+      "layout": "Split view: Equipment showcase (left) + Price List (right).",
+      "components": ["GearShowcase", "PriceList"]
+    },
+    "gallery": {
+      "layout": "Masonry grid with lightbox overlay on click."
+    },
+    "faq": {
+      "component": "Shadcn Accordion with styled triggers (plus/minus icons)."
+    }
+  },
+  "universal_guidelines": [
+    "Don't make generic centered layouts. Use asymmetry.",
+    "Create depth through layered design elements (z-index).",
+    "Buttons must have a 'tactile' feel - clear hover and active states.",
+    "Typography hierarchy must be extreme - Huge Headings vs Readable Body.",
+    "No generic AI 'slop' - ensure the 'Winter Sports' vibe is authentic (cold, crisp, fast)."
+  ]
+}
