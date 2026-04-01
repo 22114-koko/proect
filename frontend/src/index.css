@@ -7,6 +7,7 @@
 body {
     margin: 0;
     font-family: "DM Sans", sans-serif;
+    font-weight: 500; /* Made text bolder globally for better visibility */
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
@@ -18,54 +19,70 @@ code {
 
 @layer base {
     :root {
-        --background: 0 0% 100%;
-        --foreground: 0 0% 3.9%;
+        --background: 0 0% 100%; /* White */
+        --foreground: 0 0% 9%; /* Deep Black for high contrast text */
         --card: 0 0% 100%;
-        --card-foreground: 0 0% 3.9%;
+        --card-foreground: 0 0% 9%;
         --popover: 0 0% 100%;
-        --popover-foreground: 0 0% 3.9%;
-        --primary: 0 0% 9%;
-        --primary-foreground: 0 0% 98%;
-        --secondary: 0 0% 96.1%;
-        --secondary-foreground: 0 0% 9%;
-        --muted: 0 0% 96.1%;
-        --muted-foreground: 0 0% 45.1%;
-        --accent: 0 0% 96.1%;
-        --accent-foreground: 0 0% 9%;
+        --popover-foreground: 0 0% 9%;
+        
+        /* Changed to a vibrant, eye-catching Blue */
+        --primary: 221 83% 53%; 
+        --primary-foreground: 0 0% 100%; /* White text on blue buttons */
+        
+        --secondary: 0 0% 9%; /* Black secondary elements */
+        --secondary-foreground: 0 0% 98%; /* White text on black elements */
+        
+        --muted: 210 40% 96.1%; /* Very light blue/gray for subtle backgrounds */
+        --muted-foreground: 215 16% 47%; /* Bolder gray for muted text */
+        
+        --accent: 210 40% 96.1%;
+        --accent-foreground: 222.2 47.4% 11.2%;
+        
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 89.8%;
-        --input: 0 0% 89.8%;
-        --ring: 0 0% 3.9%;
-        --chart-1: 12 76% 61%;
-        --chart-2: 173 58% 39%;
+        
+        --border: 214.3 31.8% 91.4%;
+        --input: 214.3 31.8% 91.4%;
+        --ring: 221 83% 53%; /* Focus rings are now vibrant blue */
+        
+        --chart-1: 221 83% 53%; /* Blue */
+        --chart-2: 0 0% 9%; /* Black */
         --chart-3: 197 37% 24%;
         --chart-4: 43 74% 66%;
         --chart-5: 27 87% 67%;
-        --radius: 0rem;
+        --radius: 0.5rem; /* Added a slight rounding to corners to make it look modern, change to 0rem if you want sharp corners */
     }
     .dark {
-        --background: 0 0% 3.9%;
-        --foreground: 0 0% 98%;
+        --background: 0 0% 3.9%; /* Very dark background */
+        --foreground: 0 0% 98%; /* White text */
         --card: 0 0% 3.9%;
         --card-foreground: 0 0% 98%;
         --popover: 0 0% 3.9%;
         --popover-foreground: 0 0% 98%;
-        --primary: 0 0% 98%;
-        --primary-foreground: 0 0% 9%;
-        --secondary: 0 0% 14.9%;
+        
+        /* Slightly brighter blue for dark mode to maintain eye-catching contrast */
+        --primary: 217 91% 60%; 
+        --primary-foreground: 0 0% 100%;
+        
+        --secondary: 0 0% 15%;
         --secondary-foreground: 0 0% 98%;
-        --muted: 0 0% 14.9%;
-        --muted-foreground: 0 0% 63.9%;
-        --accent: 0 0% 14.9%;
+        
+        --muted: 0 0% 15%;
+        --muted-foreground: 215 20.2% 65.1%;
+        
+        --accent: 0 0% 15%;
         --accent-foreground: 0 0% 98%;
+        
         --destructive: 0 62.8% 30.6%;
         --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 14.9%;
-        --input: 0 0% 14.9%;
-        --ring: 0 0% 83.1%;
-        --chart-1: 220 70% 50%;
-        --chart-2: 160 60% 45%;
+        
+        --border: 0 0% 15%;
+        --input: 0 0% 15%;
+        --ring: 217 91% 60%; /* Blue focus rings */
+        
+        --chart-1: 217 91% 60%;
+        --chart-2: 0 0% 98%;
         --chart-3: 30 80% 55%;
         --chart-4: 280 65% 60%;
         --chart-5: 340 75% 55%;
