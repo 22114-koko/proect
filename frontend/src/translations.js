@@ -85,7 +85,7 @@ export const translations = {
       send: 'Send Message',
       phone: 'Phone',
       address: 'Address',
-      locationText: 'Bansko Ski Resort, Bulgaria'
+      locationText: 'Hero Ski School & Rental, 2010 Боровец'
     },
     booking: {
       title: 'Book Your Adventure',
@@ -204,7 +204,7 @@ export const translations = {
       send: 'Изпрати',
       phone: 'Телефон',
       address: 'Адрес',
-      locationText: 'Ски курорт Банско, България'
+      locationText: 'Hero Ski School & Rental, 2010 Боровец'
     },
     booking: {
       title: 'Резервирай своето приключение',
