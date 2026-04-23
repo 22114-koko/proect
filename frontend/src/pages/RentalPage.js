@@ -8,14 +8,6 @@ export default function RentalPage() {
   const { t } = useLanguage();
   const navigate = useNavigate();
 
-  const rentalItems = [
-    { name: t('rental.skis'), priceAdult: '25', priceKid: '15' },
-    { name: t('rental.snowboards'), priceAdult: '25', priceKid: '15' },
-    { name: t('rental.boots'), priceAdult: '10', priceKid: '8' },
-    { name: t('rental.helmets'), priceAdult: '8', priceKid: '5' },
-    { name: t('rental.fullPackage'), priceAdult: '45', priceKid: '30' }
-  ];
-
   const whyRentReasons = [
     { icon: Check, text: t('rental.waxed') },
     { icon: Check, text: t('rental.topBrands') },
@@ -85,40 +77,146 @@ export default function RentalPage() {
 
       {/* Pricing Table */}
       <section className="py-20 md:py-32" data-testid="pricing-section">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
-            className="bg-white border-2 border-slate-200 overflow-hidden"
+            className="bg-white border-2 border-slate-200 overflow-x-auto"
             data-testid="pricing-table"
           >
-            {/* Table Header */}
-            <div className="grid grid-cols-3 bg-secondary text-white p-6">
-              <div className="font-heading text-xl md:text-2xl font-black uppercase tracking-tight" data-testid="pricing-header-equipment">Equipment</div>
-              <div className="font-heading text-xl md:text-2xl font-black uppercase tracking-tight text-center" data-testid="pricing-header-adults">{t('rental.adults')}</div>
-              <div className="font-heading text-xl md:text-2xl font-black uppercase tracking-tight text-center" data-testid="pricing-header-kids">{t('rental.kids')}</div>
-            </div>
-
-            {/* Table Rows */}
-            {rentalItems.map((item, idx) => (
-              <div
-                key={idx}
-                className={`grid grid-cols-3 p-6 border-b border-slate-200 last:border-0 ${idx % 2 === 0 ? 'bg-slate-50' : 'bg-white'}`}
-                data-testid={`pricing-row-${idx}`}
-              >
-                <div className="font-body text-lg font-bold text-secondary">{item.name}</div>
-                <div className="font-body text-base text-secondary text-center">
-                  <span className="font-accent text-3xl font-bold text-primary">€{item.priceAdult}</span>
-                  <span className="text-sm font-bold text-slate-600 ml-1">{t('rental.perDay')}</span>
-                </div>
-                <div className="font-body text-base text-secondary text-center">
-                  <span className="font-accent text-3xl font-bold text-primary">€{item.priceKid}</span>
-                  <span className="text-sm font-bold text-slate-600 ml-1">{t('rental.perDay')}</span>
-                </div>
-              </div>
-            ))}
+            {/* Table */}
+            <table className="w-full min-w-[800px]">
+              <thead>
+                <tr className="bg-secondary text-white">
+                  <th className="p-4 text-left font-heading text-lg md:text-xl font-black uppercase tracking-tight border-r border-slate-600">
+                    {t('rental.services')}
+                  </th>
+                  <th colSpan="4" className="p-4 text-center font-heading text-lg md:text-xl font-black uppercase tracking-tight border-r border-slate-600">
+                    {t('rental.adults')}
+                  </th>
+                  <th colSpan="4" className="p-4 text-center font-heading text-lg md:text-xl font-black uppercase tracking-tight">
+                    {t('rental.children')}
+                  </th>
+                </tr>
+                <tr className="bg-slate-700 text-white">
+                  <th className="p-3 text-left font-body text-sm font-bold border-r border-slate-600"></th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-500">{t('rental.day1')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-500">{t('rental.days2')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-500">{t('rental.days3')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-600">{t('rental.days6')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-500">{t('rental.day1')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-500">{t('rental.days2')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold border-r border-slate-500">{t('rental.days3')}</th>
+                  <th className="p-3 text-center font-body text-sm font-bold">{t('rental.days6')}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {/* Carving Skis */}
+                <tr className="border-b border-slate-200 hover:bg-slate-50">
+                  <td className="p-4 font-body text-base font-bold text-secondary border-r border-slate-200">{t('rental.carvingSkis')}</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">15 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">28 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">40 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">75 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">13 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">25 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">35 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">65 €</td>
+                </tr>
+                {/* Ski Boots */}
+                <tr className="border-b border-slate-200 bg-slate-50 hover:bg-slate-100">
+                  <td className="p-4 font-body text-base font-bold text-secondary border-r border-slate-200">{t('rental.skiBoots')}</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">8 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">15 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">20 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">35 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">7 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">13 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">19 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">30 €</td>
+                </tr>
+                {/* Poles */}
+                <tr className="border-b border-slate-200 hover:bg-slate-50">
+                  <td className="p-4 font-body text-base font-bold text-secondary border-r border-slate-200">{t('rental.poles')}</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">5 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">8 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">12 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">23 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">5 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">8 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">12 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">23 €</td>
+                </tr>
+                {/* Ski Package */}
+                <tr className="border-b border-slate-200 bg-blue-50 hover:bg-blue-100">
+                  <td className="p-4 font-body text-base font-black text-secondary border-r border-slate-200">
+                    {t('rental.skiPackage')}<br/>
+                    <span className="text-sm font-normal text-slate-600">{t('rental.skiPackageDesc')}</span>
+                  </td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">20 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">40 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">55 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">100 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">18 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">35 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">45 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">85 €</td>
+                </tr>
+                {/* Snowboard */}
+                <tr className="border-b border-slate-200 hover:bg-slate-50">
+                  <td className="p-4 font-body text-base font-bold text-secondary border-r border-slate-200">{t('rental.snowboard')}</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">15 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">28 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">40 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">75 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">13 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">25 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">35 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">65 €</td>
+                </tr>
+                {/* Boots (Soft) */}
+                <tr className="border-b border-slate-200 bg-slate-50 hover:bg-slate-100">
+                  <td className="p-4 font-body text-base font-bold text-secondary border-r border-slate-200">{t('rental.bootsSoft')}</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">8 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">15 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">20 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">35 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">8 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">15 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">20 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">35 €</td>
+                </tr>
+                {/* Snowboard Package */}
+                <tr className="border-b border-slate-200 bg-blue-50 hover:bg-blue-100">
+                  <td className="p-4 font-body text-base font-black text-secondary border-r border-slate-200">
+                    {t('rental.snowboardPackage')}<br/>
+                    <span className="text-sm font-normal text-slate-600">{t('rental.snowboardPackageDesc')}</span>
+                  </td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">20 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">40 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">55 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">100 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">18 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">35 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">45 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary">85 €</td>
+                </tr>
+                {/* Premium Ski */}
+                <tr className="border-b border-slate-200 bg-slate-100 hover:bg-slate-200">
+                  <td className="p-4 font-body text-base font-black text-secondary border-r border-slate-200">{t('rental.premiumSki')}</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">30 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">50 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-100">70 €</td>
+                  <td className="p-4 text-center font-accent text-2xl font-bold text-primary border-r border-slate-200">135 €</td>
+                  <td className="p-4 text-center text-slate-400 border-r border-slate-100">-</td>
+                  <td className="p-4 text-center text-slate-400 border-r border-slate-100">-</td>
+                  <td className="p-4 text-center text-slate-400 border-r border-slate-100">-</td>
+                  <td className="p-4 text-center text-slate-400">-</td>
+                </tr>
+              </tbody>
+            </table>
           </motion.div>
 
           <motion.div
